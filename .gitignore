@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+# Jupyter
+.ipynb_checkpoints
+# 数据文件（不提交）
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.h5
+data/raw/*
+!data/raw/.gitkeep
+# 模型文件
+models/*
+!models/.gitkeep
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# 系统
+.DS_Store
+Thumbs.db
